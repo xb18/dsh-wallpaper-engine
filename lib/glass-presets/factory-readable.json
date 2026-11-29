@@ -3,10 +3,6 @@
   "id": "factory-readable",
   "name": "可读优先",
   "values": {
-    "glassSurfacePolicy": {},
-    "floaterSolidBase": true,
-    "marketStickyClip": true,
-    "marketStickyFade": 26,
     "scrim": 0.25,
     "border": 0.35,
     "blur": 24,
@@ -19,9 +15,11 @@
     "switchTransitionDir": "left",
     "switchTransitionSpeed": "normal",
     "rotationEnabled": false,
-    "rotationLiveInterval": 0,
-    "settingsMaskStrength": 100,
     "pictureSlideSeconds": 0,
+    "rotationLiveInterval": 0,
+    "workshopSort": "trend",
+    "workshopQuery": "",
+    "workshopTags": "",
     "playbackRate": 1,
     "videoVolume": 0,
     "videoAudioEnabled": true,
@@ -57,6 +55,7 @@
     "edgeCompat": true,
     "accent": "#4f8cff",
     "glassAlpha": 40,
+    "settingsMaskStrength": 100,
     "glassColor": {
       "light": "#ffffff",
       "dark": "#ffffff"
@@ -64,10 +63,10 @@
     "glassDarkSeparate": false,
     "glassFidelity": 100,
     "glassSheenStrength": 100,
-    "extraGlassSelectors": "",
     "capsuleBlur": 12,
     "capsuleColor": "#ffffff",
     "chatGlassFidelity": 100,
+    "extraGlassSelectors": "",
     "leftSidebarGlass": false,
     "leftSidebarCornerRadius": "20",
     "leftSidebarSquareTL": true,
@@ -90,8 +89,13 @@
       "conversation": "inherit",
       "thinkingTrigger": "inherit",
       "floaters": "inherit",
-      "filePreview": "inherit"
+      "filePreview": "inherit",
+      "hoverCard": "inherit"
     },
+    "glassSurfacePolicy": {},
+    "floaterSolidBase": true,
+    "marketStickyClip": true,
+    "marketStickyFade": 26,
     "settingsWindowTransparency": 100,
     "settingsWindowBlur": 60,
     "conversationColor": "#ffffff",
@@ -99,6 +103,10 @@
     "thinkingTriggerBlur": 60,
     "floatersTransparency": 100,
     "floatersBlur": 60,
+    "filePreviewTransparency": 10,
+    "filePreviewBlur": 24,
+    "hoverCardTransparency": 39,
+    "hoverCardBlur": 16,
     "leftSidebarTransparency": 100,
     "leftSidebarBlur": 60,
     "titlebarTransparency": 100,
@@ -155,11 +163,7 @@
     "avatarEnabled": false,
     "avatarSize": 40,
     "avatarRadius": 100,
-    "avatarAiRepeatRows": 6,
-    "filePreviewTransparency": 10,
-    "filePreviewBlur": 24,
-    "hoverCardTransparency": 39,
-    "hoverCardBlur": 16
+    "avatarAiRepeatRows": 6
   },
   "assets": {
     "font": {
